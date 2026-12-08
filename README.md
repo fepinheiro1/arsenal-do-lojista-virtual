@@ -6,6 +6,15 @@ Coleção curada e testada de habilidades de inteligência artificial, organizad
 
 > Feito para quem já vende: lojista com tráfego ativo que quer transformar mais do que já entra na loja em resultado.
 
+## Comece aqui
+
+**Diga “Quero melhorar minha loja”.** O Arsenal pergunta uma coisa por vez, usa o que você já contou e te leva para a ferramenta certa. Se você já sabe o que quer, pode pedir diretamente, como “quero melhorar a descrição deste produto”.
+
+- **Para instalar no Claude**, carregue o ZIP da skill em **Personalizar → Skills**. No Claude Code, você também pode descompactar o ZIP e copiar a pasta `arsenal-comece-aqui` para `.claude/skills/`. Uma instalação dá acesso às ferramentas do Arsenal. [Instruções da skill](arsenal-comece-aqui/SKILL.md)
+- **Para usar em uma conversa**, copie o [prompt Comece aqui](arsenal-comece-aqui/prompt.md) e cole na sua IA. Depois, diga o que quer melhorar ou comece com “Quero melhorar minha loja”.
+
+[Veja exemplos de conversa](arsenal-comece-aqui/exemplo.md).
+
 ---
 
 ## Como está organizado
@@ -56,6 +65,8 @@ nome-da-skill/
 ```
 
 O molde padrão que toda skill segue está em [`_template/`](_template/).
+
+Para gerar o ZIP instalável do Comece aqui a partir deste repositório, rode `python3 scripts/empacotar-comece-aqui.py arsenal-comece-aqui.zip` na raiz. O pacote reúne as versões atuais das instruções. [Guia de instalação do Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 ---
 
